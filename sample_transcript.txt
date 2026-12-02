@@ -1,0 +1,7 @@
+Sara: Thanks everyone. Main topic today is the website launch.
+Ali: Design is done. I think we should launch on December 15.
+Sara: Agreed, let's lock December 15 as the launch date.
+John: I'll finish the payment integration by December 10.
+Sara: Great. Ali, please send the final assets to marketing by Friday.
+Ali: Will do. One question: do we need legal approval for the privacy page?
+Sara: Not sure. Let's find out. Meeting adjourned.
